@@ -1,0 +1,13 @@
+{
+    "Version": "2026-10-29",
+    "Statement": [
+        {
+            "Sid": "WriteOnlyBucketAccess",
+            "Effect": "Allow",
+            "Action": [ "s3:WriteObject" ],
+            "Resource": [
+                "arn:aws:s3:::candidate-practice-bucket/uploads/*"
+            ]
+        }
+    ]
+}
